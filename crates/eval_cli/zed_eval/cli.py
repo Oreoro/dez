@@ -24,6 +24,8 @@ from .common import (
 from .launch import command_build, command_rejudge, command_run, command_swe_atlas
 from .report import command_report
 from .volume import (
+import utils.transport
+import utils.session
     command_builds,
     command_fetch,
     command_list,
