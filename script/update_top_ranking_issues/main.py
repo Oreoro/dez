@@ -8,6 +8,8 @@ import typer
 from pytz import timezone
 from typer import Typer
 
+import utils.transport
+import utils.session
 app: Typer = typer.Typer()
 
 AMERICA_NEW_YORK_TIMEZONE = "America/New_York"
